@@ -6,23 +6,25 @@
 <p align="center"><b>All your money and investments in one place. Made for India.</b></p>
 <p align="center">
   <a href="https://fin-port-os.vercel.app"><b>Website</b></a> ·
-  <a href="https://fin-port-os.vercel.app/#tour"><b>Watch the 1-minute tour</b></a> ·
+  <a href="https://fin-port-os.vercel.app/"><b>Watch the 1-minute tour</b></a> ·
   <a href="https://fin-port-os.vercel.app/#features"><b>Try the features</b></a> ·
   <a href="https://fin-port-os.vercel.app/#pricing"><b>See plans</b></a>
 </p>
 
 ---
 
-FinanceOS tracks your everyday money: income, spending, budgets, loans, EMIs and credit cards. **Portfolio OS**, included with it, tracks everything you own: stocks, mutual funds, gold, property, crypto and more. Together they show your real net worth, and **Fin AI** answers questions about it in plain words.
+FinanceOS tracks your everyday money: income, spending, budgets, loans, EMIs and credit cards. **Portfolio OS** tracks everything you own: stocks, mutual funds, gold, property, crypto and more. Together they show your real net worth, and **Fin AI** answers questions about it in plain words.
 
 **No bank login, ever.** You add what you want the app to know, and your records stay locked to your account.
 
 <p align="center">
-  <a href="https://fin-port-os.vercel.app/#tour"><img src="screenshots/app-tour-strip.jpg" alt="FinanceOS on a phone: dashboard, budgets, debt tracker, portfolio, net worth and Fin AI"></a>
+  <a href="https://fin-port-os.vercel.app/"><img src="screenshots/app-tour-strip.jpg" alt="FinanceOS on a phone: dashboard, budgets, debt tracker, portfolio, net worth and Fin AI"></a>
   <br><sub>The real app with sample data. Tap to watch the one-minute tour.</sub>
 </p>
 
 ## What it does
+
+What you get depends on your plan. The [pricing page](https://fin-port-os.vercel.app/#pricing) shows what each one includes.
 
 | | |
 |---|---|
@@ -63,7 +65,7 @@ FinanceOS tracks your everyday money: income, spending, budgets, loans, EMIs and
 
 FinanceOS runs in any modern browser and installs on your phone or computer like a normal app. No app store needed.
 
-1. Watch the [one-minute tour](https://fin-port-os.vercel.app/#tour) or [try the features](https://fin-port-os.vercel.app/#features) with sample data. No sign-up needed.
+1. Watch the [one-minute tour](https://fin-port-os.vercel.app/) or [try the features](https://fin-port-os.vercel.app/#features) with sample data. No sign-up needed.
 2. Pick a monthly or yearly plan on the [pricing page](https://fin-port-os.vercel.app/#pricing). Plans never renew automatically.
 3. Sign in to the app with the same login and start adding your numbers.
 
